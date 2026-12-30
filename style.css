@@ -1,0 +1,106 @@
+* {
+    margin: 0px;
+}
+.h1 {
+    background-color: #FFCC00;
+    height: 350px;
+}
+.h2 {
+    font-size: 300%;
+    width: 400px;
+    margin-left: 150px;
+    padding: 30px;
+}
+.h3 {
+    margin-left: 200px;
+    margin-top: -20px;
+}
+.h4 {
+    background-color: black;
+    width: 100px;
+    height: 15px;
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+}
+.h5 {
+    display: flex;
+    gap: 30px;
+    margin-left: 180px;
+}
+.h6 {
+    width: 514px;
+    height: 353px;
+    margin-left: 750px;
+    margin-top: -245px;
+}
+.h7 {
+    background-color: rgb(215, 215, 215);
+    width: 200px;
+    height: 80px;
+    padding: 20px;
+    margin-top: 50px;
+    margin-left: 100px;
+    border-radius: 20px;
+}
+.h8 {
+    color: gray;  
+}
+.h10 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.h11 {
+    background-color: black;
+    padding: 20px;
+    color: #FFCC00;
+    text-align: center;
+    margin-top: 30px;
+}
+@media (max-width: 768px) {
+    .h1 {
+        height: auto;
+    }
+    .h2 {
+        font-size: 170%;
+        width: auto;
+        margin-left: 0;
+        padding: 15px 10px;
+    }
+    .h3 {
+        margin: 0 10px;
+    }
+    .h4 {
+        width: auto;
+        height: auto;
+        padding: 12px;
+        border-radius: 12px;
+    }
+    .h5 {
+        flex-direction: column;
+        gap: 6px;
+        margin: 0 10px 28px;
+    }
+    .h6 {
+        display: block;
+        width: 100%;
+        height: 220px;
+        margin: 0;
+    }
+    .h7 {
+        width: auto;
+        height: auto;
+        margin: 0;
+    }
+    .h10 {
+        flex-direction: column;
+        gap: 8px;
+        padding: 20px 10px 0;
+    }
+    .h11 {
+        margin-top: 20px;
+        padding: 12px;
+    }
+}
